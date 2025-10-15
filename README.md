@@ -47,7 +47,7 @@ Cada página é uma conversa. Cada botão é uma escolha. Cada capítulo é um p
 
 🔗 Acesse o documentário
 
-👉 capitulodemim.netlify.app
+👉 https//capitulodemim.netlify.app
 
 ---
 
